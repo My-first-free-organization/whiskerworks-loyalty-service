@@ -9,7 +9,7 @@ export interface CatCarrierRequest {
 
 export class CatCarrierService {
   private readonly log = new Logger('cat-carrier');
-  private readonly maxRetries = 3;
+  private readonly maxRetries = 6;
 
   async handle(req: CatCarrierRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
